@@ -214,6 +214,28 @@ Keep generated artifacts out of Git unless they are intentionally part of the
 project. This normally includes downloaded datasets, model checkpoints, cache
 directories, logs, notebook checkpoints, and large generated media files.
 
+### Keep the Mac awake during training
+
+Before starting a long run, use macOS’s built-in `caffeinate` command in a
+terminal to prevent idle sleep for 486 minutes (8 hours, 6 minutes). The display
+can still turn off. Both forms leave macOS power settings unchanged.
+
+Run in the foreground:
+
+```shell
+caffeinate -i -t 29160
+```
+
+To run in the background and keep the Mac awake even after closing that
+terminal window, use `nohup`:
+
+```shell
+nohup caffeinate -i -t 29160 >/dev/null 2>&1 &
+```
+
+To stop it early, run `kill $!` in the same shell before starting another
+background job.
+
 ## Conda environment lifecycle
 
 ### Inspect environments and packages

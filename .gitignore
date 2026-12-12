@@ -216,3 +216,10 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# macOS Finder metadata
+.DS_Store
+
+# Local GAN files and training outputs
+/testdrive-gan/cars-dcgan/
+/testdrive-rnn/ec07_1_rnn/lightning_logs/
