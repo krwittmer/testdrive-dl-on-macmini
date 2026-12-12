@@ -214,6 +214,20 @@ Keep generated artifacts out of Git unless they are intentionally part of the
 project. This normally includes downloaded datasets, model checkpoints, cache
 directories, logs, notebook checkpoints, and large generated media files.
 
+## Running the DCGAN notebook
+
+Set `CARS_DATA_DIR` to the directory containing the training images. If your
+dataset is under `source/local-repos` in your home directory, run this in the
+terminal you’ll use to launch Jupyter or VS Code:
+
+```shell
+export CARS_DATA_DIR="$HOME/source/local-repos/Yangyangii-GAN/archive/cars_train/cars_train"
+```
+
+Open `testdrive-gan/cars-dcgan/DCGAN.ipynb` and select the `testdrive-dl-mm`
+kernel. The dataset setup cell prints the path it uses. If `CARS_DATA_DIR` is
+unset, the notebook looks for `cars_train` in the kernel’s working directory.
+
 ### Keep the Mac awake during training
 
 Before starting a long run, use macOS’s built-in `caffeinate` command in a
