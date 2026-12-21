@@ -223,3 +223,10 @@ __marimo__/
 # Local GAN files and training outputs
 /testdrive-gan/cars-dcgan/
 /testdrive-rnn/ec07_1_rnn/lightning_logs/
+
+# Local CNN and RNN datasets and training outputs
+/testdrive-cnn/data/
+/testdrive-cnn/hello-cnn/mnist_cnn_loss_3d.png
+/testdrive-cnn/hello-cnn/mnist_cnn_loss_batches.png
+/testdrive-rnn/rnn-coursera-dl/aclImdb/
+/testdrive-rnn/rnn-coursera-dl/rnn_model.pt
